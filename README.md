@@ -1,11 +1,12 @@
-# Bot de Discord en español — v1.7.0
+# Bot de Discord en español — v1.7.1
 
 Bot con moderación, utilidades, economía, niveles, tickets y TecnoBot Arcade con 61 juegos web. Su presencia alterna entre usuarios y servidores con `/help`. Comandos slash. Escribe `/ayuda` para ver todo.
 
 ## Instalar
 ```
 pip install -r requirements.txt
-echo 'DISCORD_TOKEN=tu_token' > .env
+cp .env.example .env
+# Edita .env y reemplaza pon_aqui_tu_token por el token de Discord
 python setup_db.py   # opcional, el bot lo hace solo
 python bot.py
 ```

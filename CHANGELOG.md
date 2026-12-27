@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.1
+- Corrige `bot.py`: restaura el bot en Python para que funcione con `python bot.py`.
+- Carga `DISCORD_TOKEN` desde el archivo `.env` ubicado junto a `bot.py`; una variable del entorno del servicio tiene prioridad.
+- Ajusta el puerto predeterminado de TecnoBot Arcade a 8080.
+
+
 ## 1.7.0
 - Añade 51 minijuegos jugables, para un total de 61 en TecnoBot Arcade.
 - Nuevos retos de trivia, matemáticas, adivinanzas, reflejos, tap, memoria, secuencias, palabras, laberintos y esquivar obstáculos.
